@@ -1,0 +1,134 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+
+header#featured_container {
+  width: 100%;
+  background-color: #f4f6f9;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  border-top: 1px solid #e1e4e8;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+header#featured_container .container {
+  max-width: 1170px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+header#featured_container .form-group {
+  margin-bottom: 0;
+}
+
+
+header#featured_container .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+header#featured_container .row + .row {
+  margin-top: 20px;
+}
+
+header#featured_container .views-col {
+  width: 50%;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+
+header#featured_container .views-col > div > span > a {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background-color: #002e5b;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+
+header#featured_container img.img-responsive {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  opacity: 0.95;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+header#featured_container .views-col a:hover img.img-responsive {
+  transform: scale(1.04);
+  opacity: 1;
+}
+
+
+header#featured_container .shadow_featured {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 32, 68, 0.9) 0%,
+    rgba(0, 32, 68, 0.45) 50%,
+    rgba(0, 0, 0, 0.05) 100%
+  );
+  pointer-events: none;
+}
+
+
+header#featured_container h2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 18px 20px;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+header#featured_container h2 span {
+  display: block;
+  color: #ffffff;
+}
+
+header#featured_container .views-col a:hover h2 span {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 767px) {
+  header#featured_container .views-col {
+    width: 100%;
+  }
+
+  header#featured_container .views-col + .views-col {
+    margin-top: 20px;
+  }
+
+  header#featured_container h2 {
+    font-size: 15px;
+    padding: 14px 16px;
+  }
+}
