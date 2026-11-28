@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №3 — ВСП «Фаховий коледж інформаційних технологій»</title>
+</head>
+<body>
+
+  <!-- Навігація для повернення на головну сторінку -->
+  <nav>
+    <a href="../index.html">← Повернутися на головну сторінку курсу</a>
+  </nav>
+
+  <!-- 4.4. Заголовок H1 з назвою YouTube-каналу закладу -->
+  <header>
+    <h1>ВСП «Фаховий коледж інформаційних технологій Національного університету «Львівська політехніка»</h1>
+  </header>
+
+  <main>
+    <!-- 4.5. Перша секція: логотип коледжу висотою 300px -->
+    <section>
+      <img src="media/logo.png.png" alt="Логотип Фахового коледжу інформаційних технологій" height="300">
+    </section>
+
+    <!-- 4.6. Друга секція: опис та кнопка "Підписатися" -->
+    <section>
+      <p>
+        Офіційний YouTube-канал ВСП «Фаховий коледж інформаційних технологій НУ «Львівська політехніка». 
+        Тут ви знайдете відео про навчання, студентське життя, дні відкритих дверей та ІТ-заходи коледжу.
+      </p>
+      <a href="https://www.youtube.com/@itcollegelviv" target="_blank" rel="noopener noreferrer">
+        <button type="button">Підписатися</button>
+      </a>
+    </section>
+
+    <!-- 4.7. Третя секція: локальне відео .mp4 (висота 540px, ширина 80%) -->
+    <section>
+      <h2>Відео про навчання в коледжі</h2>
+      <video controls height="540" style="width: 80%;">
+        <source src="media/video.mp4" type="video/mp4">
+        Ваш браузер не підтримує тег video. <a href="media/video.mp4">Завантажити відео</a>.
+      </video>
+    </section>
+
+    <!-- 4.8. Четверта секція: аудіофайл -->
+    <section>
+      <h2>Аудіозапис</h2>
+      <audio controls>
+        <source src="media/audio.mp3" type="audio/mp3">
+        Ваш браузер не підтримує тег audio. <a href="media/audio.mp3">Завантажити аудіо</a>.
+      </audio>
+    </section>
+    <!-- 4.10. Шоста секція: власна карта Google через <iframe> -->
+    <section>
+      <h2>Інтерактивна карта Львова</h2>
+      <!-- Заміни посилання в src на код вставки з Google Мої карти (https://www.google.com/maps/d/) -->
+      <iframe src="https://www.google.com/maps/d/embed?mid=1RzYcJxPt59AHJnMqqOVyJl4WenhhaBM&ehbc=2E312F" width="640" height="480"></iframe> 
+    </section>
+  </main>
+
+  <!-- 4.11. Бокова панель aside зі списком із 5 прев'ю зображень та посилань на відео -->
+  <aside>
+    <h2>Рекомендовані відео каналу</h2>
+    <ul>
+      <li>
+        <a href="https://youtu.be/-zCkzxV9hO8?si=WuOr-ImyLtz7evwD" target="_blank">
+          <img src="media/p1.jpg" alt="Прев'ю відео 1" width="200">
+          <p>З новим навчальним роком!</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://youtu.be/QIdihNcK5pU?si=2utAQsD1w2JObRT9" target="_blank">
+          <img src="media/p2.jpg" alt="Прев'ю відео 2" width="200">
+          <p>Незалежність!</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://youtu.be/3NC1zuyPi-w?si=UOK_aLFt_kw5mBwJ" target="_blank">
+          <img src="media/p3.jpg" alt="Прев'ю відео 3" width="200">
+          <p>Коледж - це не просто пари, це люди</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://youtu.be/umcT2QRNh3U?si=XQc4uLR4G23pa-qZ" target="_blank">
+          <img src="media/p4.jpg" alt="Прев'ю відео 4" width="200">
+          <p>Цікаві факти про мам</p>
+        </a>
+      </li>
+      <li>
+        <a href="https://youtu.be/dUdDE_C5zJo?si=VQP_oAYx5jk49Ror" target="_blank">
+          <img src="media/p5.jpg" alt="Прев'ю відео 5" width="200">
+          <p>Студентська рада щиро вітає вас зі святом найніжнішої любові</p>
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+</body>
+</html>
