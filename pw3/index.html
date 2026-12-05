@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Trivia — Інтелектуальні вікторини та факти</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Головна навігація">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#trivia">Trivia</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#scores">Scores</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="../index.html">Всі роботи</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Розділ Home -->
+    <section id="home">
+      <h1>World Trivia</h1>
+      <p>Ласкаво просимо до «World Trivia» — інтерактивної платформи для шанувальників інтелектуальних вікторин, наукових фактів та світових рекордів. Перевіряйте свої знання у десятках категорій, змагайтеся з гравцями з усього світу та відкривайте щодня нову загадку дня.</p>
+    </section>
+
+    <!-- Розділ Trivia -->
+    <section id="trivia">
+      <h2>Цікаві факти (Trivia)</h2>
+
+      <article class="trivia-item">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&q=80" alt="Планета Земля з космосу">
+        <div>
+          <h3>Космос та Астрономія</h3>
+          <p>Один день на Венері триває довше, ніж один венеріанський рік: планета обертається навколо своєї осі за 243 земні доби, а навколо Сонця — за 225 діб.</p>
+        </div>
+      </article>
+
+      <article class="trivia-item">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=400&q=80" alt="Старовинна бібліотека з книгами">
+        <div>
+          <h3>Історія та Культура</h3>
+          <p>Оксфордський університет старший за імперію ацтеків: викладання в Оксфорді розпочалося ще у 1096 році, тоді як місто Теночтітлан заснували лише у 1325 році.</p>
+        </div>
+      </article>
+
+      <article class="trivia-item">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80" alt="Мікросхема та сучасні технології">
+        <div>
+          <h3>Наука та Технології</h3>
+          <p>Перший комп'ютерний «баг» був справжнім метеликом, якого інженери знайшли між контактами реле комп'ютера Harvard Mark II у 1947 році.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Розділ Categories -->
+    <section id="categories">
+      <h2>Категорії вікторин</h2>
+      <ul class="categories-list">
+        <li><a href="#scores">Географія</a></li>
+        <li><a href="#scores">Історія світу</a></li>
+        <li><a href="#scores">Наука і космос</a></li>
+        <li><a href="#scores">Кіно та музика</a></li>
+        <li><a href="#scores">ІТ та технології</a></li>
+        <li><a href="#scores">Спорт</a></li>
+      </ul>
+    </section>
+
+    <!-- Розділ Scores -->
+    <section id="scores">
+      <h2>Таблиця результатів (Scores)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Name</th>
+            <th>Score</th>
+            <th>Country</th>
+            <th>Category</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Olena Kovalenko</td>
+            <td>9850</td>
+            <td>Ukraine</td>
+            <td>Science &amp; Space</td>
+            <td>2026-12-01</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Liam O'Connor</td>
+            <td>9620</td>
+            <td>Ireland</td>
+            <td>World History</td>
+            <td>2026-12-02</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Hannah Weber</td>
+            <td>9410</td>
+            <td>Germany</td>
+            <td>Geography</td>
+            <td>2026-12-03</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Taras Melnyk</td>
+            <td>9180</td>
+            <td>Ukraine</td>
+            <td>IT &amp; Tech</td>
+            <td>2026-12-04</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Kenji Sato</td>
+            <td>8950</td>
+            <td>Japan</td>
+            <td>Movies &amp; Music</td>
+            <td>2026-12-05</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Розділ Subscribe -->
+    <section id="subscribe">
+      <h2>Щоденна загадка</h2>
+      <p>Отримуйте нову інтелектуальну головоломку щоранку прямо на вашу пошту.</p>
+      <button type="button" class="subscribe-btn" aria-label="Підписатися на розсилку Puzzle of the Day">
+        Puzzle of the Day <span class="sr-only">— натисніть для оформлення підписки</span>
+      </button>
+    </section>
+
+    <!-- Розділ Contact -->
+    <section id="contact">
+      <h2>Зв'язатися з нами</h2>
+      <p>Маєте цікавий факт для вікторини або пропозицію щодо співпраці? Напишіть нам!</p>
+      <form action="#" method="post" aria-label="Контактна форма World Trivia">
+        <label for="user-name">Ваше ім’я:</label>
+        <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім’я" required>
+
+        <label for="user-email">Ваш Email:</label>
+        <input type="email" id="user-email" name="email" placeholder="example@mail.com" required>
+
+        <label for="user-message">Повідомлення:</label>
+        <textarea id="user-message" name="message" rows="4" placeholder="Напишіть ваше повідомлення..." required></textarea>
+
+        <button type="submit">Надіслати</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Trivia Company. Всі права захищено.</p>
+  </footer>
+</body>
+</html>
