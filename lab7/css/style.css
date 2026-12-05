@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* Варіант 1: header#events_container на Flexbox */
+header#events_container {
+  background-color: #003366;
+  color: #ffffff;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-badge {
+  background-color: #f59e0b;
+  color: #003366;
+  font-weight: 800;
+  padding: 6px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.logo-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+/* Блок "Новини університету" (div.main-container) */
+div.main-container {
+  max-width: 1280px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #003366;
+  padding-bottom: 10px;
+}
+
+.section-header h1 {
+  font-size: 26px;
+  color: #003366;
+}
+
+.all-news-link {
+  color: #003366;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.all-news-link:hover {
+  color: #d97706;
+  transform: translateX(4px);
+}
+
+/* Сітка новин (CSS Grid) — Mobile за замовчуванням: 1 колонка (до 767px) */
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* Картка новини + transition та hover-анімація */
+.news-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.5s ease both;
+}
+
+.news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 51, 102, 0.16);
+}
+
+.news-img-wrapper {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.news-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.news-card:hover .news-img-wrapper img {
+  transform: scale(1.06);
+}
+
+.news-content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.news-date {
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.news-title {
+  font-size: 17px;
+  color: #111827;
+  line-height: 1.35;
+  transition: color 0.25s ease;
+}
+
+.news-card:hover .news-title {
+  color: #003366;
+}
+
+.news-excerpt {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Анімація появи карток */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile (до 767px) — адаптація шапки */
+@media (max-width: 767px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .section-header h1 {
+    font-size: 22px;
+  }
+}
+
+/* Tablet (768px – 1023px) — 2 колонки */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop (1024px і більше) — 4 колонки */
+@media (min-width: 1024px) {
+  .news-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
