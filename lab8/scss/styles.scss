@@ -1,0 +1,200 @@
+// 1. Змінні кольорів
+$primary-color: #003865;
+$secondary-color: #f5a623;
+$text-color: #222222;
+$muted-text: #666666;
+$bg-color: #f4f6f9;
+$card-bg: #ffffff;
+
+// 2. Змінні розмірів шрифтів
+$font-size-base: 16px;
+$font-size-sm: 13px;
+$font-size-md: 15px;
+$font-size-lg: 17px;
+$font-size-xl: 26px;
+
+// 3. Мапа брейкпоінтів та міксин для медіа-запитів
+$breakpoints: (
+  mobile: 576px,
+  tablet: 768px,
+  desktop: 1024px
+);
+
+@mixin respond-to($breakpoint) {
+  @if map-has-key($breakpoints, $breakpoint) {
+    @media (min-width: map-get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: $bg-color;
+  color: $text-color;
+  font-size: $font-size-base;
+  line-height: 1.5;
+}
+
+// 4. Вкладеність для шапки сайту (header#events_container)
+header#events_container {
+  background-color: $primary-color;
+  color: #ffffff;
+  padding: 15px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+  .header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    @include respond-to(tablet) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  .logo-block {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .logo-badge {
+      background-color: $secondary-color;
+      color: $primary-color;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    .site-title {
+      font-size: $font-size-md;
+      font-weight: 600;
+    }
+  }
+
+  .main-nav {
+    ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+
+      li {
+        a {
+          color: #ffffff;
+          text-decoration: none;
+          font-size: $font-size-md;
+          padding: 6px 12px;
+          border-radius: 4px;
+          transition: background 0.2s;
+
+          &:hover,
+          &.active {
+            background-color: rgba(255, 255, 255, 0.18);
+          }
+        }
+      }
+    }
+  }
+}
+
+// 5. Вкладеність для основного контейнера та карток новин
+.container {
+  max-width: 1280px;
+  margin: 30px auto;
+  padding: 0 20px;
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    border-bottom: 2px solid $primary-color;
+    padding-bottom: 10px;
+
+    h1 {
+      font-size: $font-size-xl;
+      color: $primary-color;
+    }
+
+    .all-news {
+      color: $primary-color;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: $font-size-md;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .news-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+
+    @include respond-to(tablet) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @include respond-to(desktop) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .news-card {
+      background: $card-bg;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: translateY(-4px);
+      }
+
+      img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .news-content {
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .news-date {
+          font-size: $font-size-sm;
+          color: $muted-text;
+        }
+
+        h2 {
+          font-size: $font-size-lg;
+          color: $primary-color;
+          line-height: 1.35;
+        }
+
+        p {
+          font-size: 14px;
+          color: #444444;
+        }
+      }
+    }
+  }
+}
